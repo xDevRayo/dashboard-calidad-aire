@@ -1,8 +1,8 @@
 # 🌫️ ¿Qué tan limpio es el aire que respiramos en Colombia? – Dashboard interactivo
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](URL_STREAMLIT)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://calidad-aire-colombia-unad.streamlit.app)
 
-**Dashboard publicado:** URL_STREAMLIT
+**Dashboard publicado:** https://calidad-aire-colombia-unad.streamlit.app
 
 ## Descripción del proyecto
 
@@ -60,8 +60,8 @@ Requisitos: Python 3.10 o superior y Git.
 
 1. Clonar el repositorio:
    ```bash
-   git clone URL_GITHUB
-   cd dashboard-calidad-aire-colombia
+   git clone https://github.com/xDevRayo/dashboard-calidad-aire.git
+   cd dashboard-calidad-aire
    ```
 2. (Opcional) Crear y activar un entorno virtual:
    ```bash
